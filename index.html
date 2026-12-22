@@ -174,6 +174,8 @@
     .wifi-line { display:flex; justify-content:space-between; gap:12px; margin:0; padding:10px 0; border-top:1px solid var(--line); font-size:16px; }
     .wifi-line .wifi-label { font-size:13px; }
     .wifi-pass { letter-spacing:.02em; }
+    .wifi-line-btn { width:100%; border-left:0; border-right:0; border-bottom:0; background:transparent; color:inherit; font:inherit; text-align:left; cursor:pointer; align-items:center; }
+    .wifi-line-btn .wifi-copy { margin-left:8px; }
     .wifi-btn { display:block; width:100%; min-height:48px; margin:12px 0 4px; border:0; border-radius:999px; background:var(--rose-dark); color:#fff; font-size:16px; font-weight:700; cursor:pointer; }
     .wifi-btn:active { opacity:.85; }
     .wifi-steps { margin:10px 0 0; padding-left:20px; color:var(--muted); font-size:14px; line-height:1.6; }
@@ -761,7 +763,7 @@
         <section class="info-section" id="guest-wifi" aria-labelledby="wifi-heading">
           <h3 id="wifi-heading">Guest WiFi</h3>
           <p class="wifi-line"><span class="wifi-label">Network</span> <strong>Elomi Nails Guest</strong></p>
-          <p class="wifi-line"><span class="wifi-label">Password</span> <strong class="wifi-pass">Showyoursmile</strong></p>
+          <button class="wifi-line wifi-line-btn" type="button" data-copy="Showyoursmile" data-message="Password copied. Open Settings › Wi-Fi › Elomi Nails Guest and paste."><span class="wifi-label">Password</span> <span><strong class="wifi-pass">Showyoursmile</strong> <span class="wifi-copy">Copy</span></span></button>
           <button class="wifi-btn" type="button" data-copy="Showyoursmile" data-message="Password copied. Open Settings › Wi-Fi › Elomi Nails Guest and paste.">Copy Wi-Fi password</button>
           <ol class="wifi-steps">
             <li>Tap <strong>Copy Wi-Fi password</strong>.</li>
