@@ -252,6 +252,29 @@
       line-height: 1.7;
     }
 
+    .popular-guides {
+      padding: 26px 0;
+      border-block: 1px solid var(--line);
+    }
+    .popular-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+      gap: 14px;
+      margin: 20px 0;
+    }
+    .popular-grid a {
+      padding: 18px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      text-decoration: none;
+    }
+    .popular-grid a:hover, .popular-grid a:focus-visible { border-color: var(--ink-2); }
+    .popular-grid h3 { margin-bottom: 8px; font-size: 24px; line-height: 1.1; }
+    .popular-grid p { margin: 0; color: var(--ink-2); font-size: 14px; line-height: 1.6; }
+    .popular-guides > a { font-weight: 700; text-underline-offset: 4px; }
+    .popular-guides a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
     .portfolio {
       display: flex;
       align-items: center;
@@ -631,6 +654,59 @@
       *, *::before, *::after { transition: none !important; }
     }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NailSalon",
+    "@id": "https://elominails.com/#salon",
+    "name": "Elomi Nails",
+    "url": "https://elominails.com/",
+    "telephone": "+1-352-352-8606",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "307 N US Hwy 27 N, Suite C",
+      "addressLocality": "Minneola",
+      "addressRegion": "FL",
+      "postalCode": "34715",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:30",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "10:30",
+        "closes": "18:00"
+      }
+    ],
+    "areaServed": [
+      "Minneola",
+      "Clermont",
+      "Montverde",
+      "Groveland",
+      "Howey-in-the-Hills",
+      "Astatula",
+      "Ferndale"
+    ],
+    "hasMap": "https://www.google.com/maps/dir/?api=1&destination=307%20N%20US%20Highway%2027%20N%20Ste%20C%2C%20Minneola%2C%20FL%2034715%2C%20United%20States",
+    "sameAs": [
+      "https://www.facebook.com/p/ElomiNails-61594607686033/",
+      "https://www.instagram.com/elominails"
+    ]
+  }
+  </script>
 </head>
 <body>
   <main class="page">
@@ -687,6 +763,37 @@
       <p class="intro-link" style="margin:0 0 18px;font-size:15px;color:var(--muted)">Looking for stronger natural nails? Learn about our <a href="/builder-gel-minneola/" style="color:var(--rose-dark);font-weight:600">Builder Gel Nails in Minneola &amp; Clermont</a> &mdash; Builder Gel Overlay $60, gel polish included.</p>
       <p class="intro-link" style="margin:0 0 18px;font-size:15px;color:var(--muted)">More services: <a href="/gel-x-minneola/" style="color:var(--rose-dark);font-weight:600">Gel-X Extensions</a> &middot; <a href="/acrylic-nails-minneola/" style="color:var(--rose-dark);font-weight:600">Acrylic Nails</a> &middot; <a href="/pedicure-minneola/" style="color:var(--rose-dark);font-weight:600">Pedicures in Minneola</a> &middot; <a href="/gel-manicure-minneola/" style="color:var(--rose-dark);font-weight:600">Gel Manicures</a> &middot; <a href="/dip-powder-nails-minneola/" style="color:var(--rose-dark);font-weight:600">Dip Powder</a> &middot; <a href="/waxing-minneola/" style="color:var(--rose-dark);font-weight:600">Waxing</a> &middot; <a href="/kids-nails-minneola/" style="color:var(--rose-dark);font-weight:600">Kids Nails</a> &middot; <a href="https://www.facebook.com/p/ElomiNails-61594607686033/" target="_blank" rel="noopener noreferrer" style="color:var(--rose-dark);font-weight:600">Facebook</a></p>
       <p class="intro-link" style="margin:0 0 18px;font-size:15px;color:var(--muted)"><a href="/gallery/" style="color:var(--rose-dark);font-weight:700">Nail gallery</a> &middot; <a href="/guides/" style="color:var(--rose-dark);font-weight:700">Nail guides</a>: <a href="/guides/builder-gel-vs-acrylic/" style="color:var(--rose-dark);font-weight:600">Builder Gel vs Acrylic</a> &middot; <a href="/guides/how-long-does-builder-gel-last/" style="color:var(--rose-dark);font-weight:600">How Long Builder Gel Lasts</a> &middot; <a href="/guides/gel-x-vs-acrylic/" style="color:var(--rose-dark);font-weight:600">Gel-X vs Acrylic</a> &middot; <a href="/guides/pedicure-types-explained/" style="color:var(--rose-dark);font-weight:600">Which Pedicure?</a> &middot; <a href="/guides/dip-powder-vs-gel-manicure/" style="color:var(--rose-dark);font-weight:600">Dip vs Gel</a> &middot; <a href="/guides/kids-nail-visit-tips/" style="color:var(--rose-dark);font-weight:600">Kids Nail Visits</a> &middot; <a href="/guides/nail-shapes-guide/" style="color:var(--rose-dark);font-weight:600">Nail Shapes</a> &middot; <a href="/guides/make-gel-manicure-last/" style="color:var(--rose-dark);font-weight:600">Make Gel Last</a> &middot; <a href="/guides/first-time-waxing-tips/" style="color:var(--rose-dark);font-weight:600">First-Time Waxing</a> &middot; <a href="/guides/hard-gel-vs-builder-gel/" style="color:var(--rose-dark);font-weight:600">Hard Gel vs Builder Gel</a> &middot; <a href="/guides/acrylic-fill-guide/" style="color:var(--rose-dark);font-weight:600">Acrylic Fills</a> &middot; <a href="/guides/first-visit-elomi-nails/" style="color:var(--rose-dark);font-weight:600">Your First Visit</a></p>
+
+      <section class="popular-guides" aria-labelledby="popular-heading">
+        <h2 id="popular-heading">Popular Guides</h2>
+        <div class="popular-grid">
+          <a href="/guides/nail-prices-minneola/">
+            <h3>Nail Prices in Minneola</h3>
+            <p>View the Elomi Nails price guide in Minneola, FL…</p>
+          </a>
+          <a href="/guides/first-visit-elomi-nails/">
+            <h3>Your First Visit</h3>
+            <p>Planning your first visit to Elomi Nails in Minneola, FL?</p>
+          </a>
+          <a href="/guides/builder-gel-vs-acrylic/">
+            <h3>Builder Gel vs Acrylic</h3>
+            <p>Compare builder gel vs acrylic nails: feel, weight, upkeep, removal, and pricing…</p>
+          </a>
+          <a href="/guides/pedicure-types-explained/">
+            <h3>Pedicure Types</h3>
+            <p>Compare all 5 pedicure tiers ($32 to $75) and add-ons at Elomi Nails in Minneola, FL.</p>
+          </a>
+          <a href="/guides/how-to-book-elomi-nails/">
+            <h3>How to Book</h3>
+            <p>Book at Elomi Nails in Minneola online with no deposit, by phone or text at 352-352-8606, or walk in.</p>
+          </a>
+          <a href="/gallery/">
+            <h3>Nail Design Gallery</h3>
+            <p>Browse recent nail designs from Elomi Nails in Minneola, FL…</p>
+          </a>
+        </div>
+        <a href="/guides/">See all guides →</a>
+      </section>
 
       <section class="portfolio" aria-labelledby="portfolio-heading">
         <div>
