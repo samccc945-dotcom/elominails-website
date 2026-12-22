@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elominails.com/sitemap.xml
