@@ -177,6 +177,7 @@
     #guide-search {
       display: block;
       width: 100%;
+      min-height: 44px;
       margin-top: 6px;
       padding: 10px 14px;
       font: inherit;
@@ -1184,8 +1185,8 @@
       </nav>
       <div id="guide-filter" hidden>
         <label for="guide-search"><strong>Search guides</strong></label>
-        <input id="guide-search" type="search" autocomplete="off">
-        <p id="guide-status" role="status"></p>
+        <input id="guide-search" type="search" autocomplete="off" placeholder="Try: gel x, pedicure, wedding…">
+        <p id="guide-status" role="status" aria-live="polite"></p>
       </div>
     </section>
 
@@ -2056,23 +2057,26 @@
   <script id="guide-search-script">
     const search = document.getElementById('guide-search');
     const navigation = document.getElementById('guide-nav');
+    const normalize = text => text.toLowerCase().replace(/[-–—]/g, ' ').replace(/\s+/g, ' ').trim();
     const groups = Array.from(navigation.querySelectorAll('a'), link => {
       const section = document.getElementById(link.hash.slice(1)).closest('section');
-      const cards = Array.from(section.querySelectorAll('.guide-card'), card => ({
-        card,
-        fields: Array.from(card.querySelectorAll('h3, p'), field => field.textContent.toLowerCase())
-      }));
+      const cards = Array.from(section.querySelectorAll('.guide-card'), card => {
+        const raw = Array.from(card.querySelectorAll('h3, p'), field => field.textContent.toLowerCase()).join(' ');
+        return { card, raw, normalized: normalize(raw) };
+      });
       return { link, section, cards };
     });
 
     function filterGuides() {
       const query = search.value.trim().toLowerCase();
+      const normalizedQuery = normalize(query);
       let total = 0;
       for (const { link, section, cards } of groups) {
         let matches = 0;
-        for (const { card, fields } of cards) {
-          card.hidden = !fields.some(text => text.includes(query));
-          if (!card.hidden) matches++;
+        for (const { card, raw, normalized } of cards) {
+          const matched = !query || raw.includes(query) || normalized.includes(normalizedQuery);
+          card.hidden = !matched;
+          if (matched) matches++;
         }
         section.hidden = link.hidden = matches === 0;
         total += matches;
@@ -2080,7 +2084,7 @@
       navigation.hidden = total === 0;
       document.getElementById('guide-status').textContent = !query ? '' :
         total ? total + (total === 1 ? ' guide found' : ' guides found') :
-        'No guides match — try ‘pedicure’ or ‘builder gel’';
+        'No guides match. Try another word or call/text 352-352-8606.';
     }
 
     search.addEventListener('input', filterGuides);
