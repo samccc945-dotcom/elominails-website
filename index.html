@@ -6,9 +6,6 @@
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#173431" />
   <link rel="icon" href="data:," />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <title>Elomi Nails | Minneola Nail Salon</title>
   <meta name="description" content="Elomi Nails is a nail salon in Minneola, FL on US-27 near Clermont: builder gel, gel manicures, Gel-X, acrylics, dip powder, pedicures and waxing." />
   <link rel="canonical" href="https://elominails.com/" />
@@ -19,724 +16,179 @@
   <meta property="og:site_name" content="Elomi Nails">
   <meta name="twitter:card" content="summary">
   <style>
-    :root {
-      --ink: #173431;
-      --ink-2: #244743;
-      --paper: #ffffff;
-      --wash: #f5f7f5;
-      --rose: #e76f66;
-      --rose-dark: #c45149;
-      --soft-rose: #fff0ed;
-      --line: #dce4e1;
-      --muted: #60716e;
-      --shadow: 0 18px 44px rgba(19, 47, 44, .13);
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      min-width: 320px;
-      background: var(--wash);
-      color: var(--ink);
-      font-family: "Manrope", sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-    a, button { -webkit-tap-highlight-color: transparent; }
-    a { color: inherit; }
-    button { font: inherit; }
-
-    .page {
-      min-height: 100svh;
-      max-width: 1180px;
-      margin: 0 auto;
-      background: var(--paper);
-    }
-
-    .hero {
-      position: relative;
-      overflow: hidden;
-      padding: max(30px, env(safe-area-inset-top)) 24px 34px;
-      background: var(--ink);
-      color: white;
-    }
-    .hero::before,
-    .hero::after {
-      content: "";
-      position: absolute;
-      border: 1px solid rgba(255,255,255,.14);
-      border-radius: 50%;
-      pointer-events: none;
-    }
-    .hero::before { width: 250px; height: 250px; right: -126px; top: -106px; }
-    .hero::after { width: 160px; height: 160px; right: -62px; top: -40px; }
-    .hero-inner { position: relative; z-index: 1; max-width: 680px; }
-    .location {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin: 0 0 18px;
-      color: #cce0dc;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: .16em;
-      text-transform: uppercase;
-    }
-    .location svg { width: 15px; height: 15px; color: #ffaaa2; }
-    h1 {
-      max-width: 620px;
-      margin: 0;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: clamp(45px, 11vw, 74px);
-      font-weight: 600;
-      line-height: .92;
-      letter-spacing: -.035em;
-      text-wrap: balance;
-    }
-    .hero-copy {
-      max-width: 520px;
-      margin: 20px 0 25px;
-      color: #e0ebe8;
-      font-size: 16px;
-      line-height: 1.65;
-    }
-
-    .primary-action,
-    .small-action,
-    .booking-bar a {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      text-decoration: none;
-      font-weight: 700;
-      transition: background .18s ease, transform .18s ease;
-    }
-    .primary-action {
-      min-height: 54px;
-      padding: 0 22px;
-      background: var(--rose);
-      color: #fff;
-      border-radius: 6px;
-      box-shadow: 0 8px 24px rgba(231,111,102,.22);
-    }
-    .primary-action:hover { background: #f07a70; }
-    .primary-action:active, .small-action:active, .booking-bar a:active { transform: translateY(1px); }
-    .primary-action svg, .small-action svg { width: 19px; height: 19px; }
-    .emergency-action {
-      display: flex;
-      align-items: center;
-      width: fit-content;
-      margin-top: 16px;
-      color: #fff;
-      font-size: 14px;
-      font-weight: 700;
-      text-underline-offset: 4px;
-    }
-    .emergency-action::before {
-      content: "";
-      width: 8px;
-      height: 8px;
-      margin-right: 9px;
-      border-radius: 50%;
-      background: #ffaaa2;
-      box-shadow: 0 0 0 4px rgba(255,170,162,.14);
-    }
-    .emergency-action:hover { color: #ffd2ce; }
-
-    .quick-actions {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      border-bottom: 1px solid var(--line);
-      background: #fff;
-    }
-    .small-action {
-      min-height: 78px;
-      padding: 10px 8px;
-      border-right: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-      color: var(--ink);
-      font-size: 13px;
-      text-align: center;
-    }
-    .small-action:nth-child(3n) { border-right: 0; }
-    .small-action:nth-last-child(-n + 3) { border-bottom: 0; }
-    .small-action svg { color: var(--rose-dark); }
-    .small-action:hover { background: var(--soft-rose); }
-    .small-action.menu-trigger {
-      border-top: 0;
-      border-left: 0;
-      background: #fff;
-      cursor: pointer;
-    }
-    .small-action.menu-trigger:hover { background: var(--soft-rose); }
-
-    .wifi-line { display:flex; justify-content:space-between; gap:12px; margin:0; padding:10px 0; border-top:1px solid var(--line); font-size:16px; }
-    .wifi-line .wifi-label { font-size:13px; }
-    .wifi-pass { letter-spacing:.02em; }
-    .wifi-line-btn { width:100%; border-left:0; border-right:0; border-bottom:0; background:transparent; color:inherit; font:inherit; text-align:left; cursor:pointer; align-items:center; }
-    .wifi-line-btn .wifi-copy { margin-left:8px; }
-    .wifi-btn { display:block; width:100%; min-height:48px; margin:12px 0 4px; border:0; border-radius:999px; background:var(--rose-dark); color:#fff; font-size:16px; font-weight:700; cursor:pointer; }
-    .wifi-btn:active { opacity:.85; }
-    .wifi-steps { margin:10px 0 0; padding-left:20px; color:var(--muted); font-size:14px; line-height:1.6; }
-    .wifi-qr { display:flex; align-items:center; gap:14px; margin-top:14px; padding-top:14px; border-top:1px solid var(--line); }
-    .wifi-qr img { flex:0 0 auto; width:110px; height:110px; }
-    .wifi-qr p { margin:0; color:var(--muted); font-size:13px; line-height:1.55; }
-    .wifi-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      width: 100%;
-      padding: 13px 0;
-      border: 0;
-      border-top: 1px solid var(--line);
-      background: transparent;
-      color: inherit;
-      text-align: left;
-      cursor: pointer;
-    }
-    .wifi-row:hover .wifi-value { color: var(--rose-dark); }
-    .wifi-label {
-      display: block;
-      color: var(--muted);
-      font-size: 12px;
-      font-weight: 600;
-    }
-    .wifi-value {
-      display: block;
-      margin-top: 2px;
-      font-size: 16px;
-      font-weight: 700;
-    }
-    .wifi-copy {
-      display: inline-flex;
-      flex: 0 0 auto;
-      align-items: center;
-      gap: 7px;
-      color: var(--rose-dark);
-      font-size: 13px;
-      font-weight: 700;
-      text-decoration: underline;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 4px;
-    }
-    .wifi-copy svg { width: 15px; height: 15px; }
-    .wifi-note { margin: 10px 0 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
-
-    .content { padding: 34px 24px 42px; }
-    .intro {
-      padding-bottom: 26px;
-      border-bottom: 1px solid var(--line);
-    }
-    .eyebrow {
-      margin: 0 0 6px;
-      color: var(--rose-dark);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-    }
-    h2, h3 {
-      font-family: "Cormorant Garamond", Georgia, serif;
-      color: var(--ink);
-      font-weight: 600;
-    }
-    h2 { margin: 0; font-size: 36px; line-height: 1; }
-    h3 { margin: 0 0 14px; font-size: 29px; }
-    .intro p:last-child {
-      max-width: 650px;
-      margin: 12px 0 0;
-      color: var(--muted);
-      font-size: 15px;
-      line-height: 1.7;
-    }
-
-    .popular-guides {
-      padding: 26px 0;
-      border-block: 1px solid var(--line);
-    }
-    .popular-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
-      gap: 14px;
-      margin: 20px 0;
-    }
-    .popular-grid a {
-      padding: 18px;
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      text-decoration: none;
-    }
-    .popular-grid a:hover, .popular-grid a:focus-visible { border-color: var(--ink-2); }
-    .popular-grid h3 { margin-bottom: 8px; font-size: 24px; line-height: 1.1; }
-    .popular-grid p { margin: 0; color: var(--ink-2); font-size: 14px; line-height: 1.6; }
-    .popular-guides > a { font-weight: 700; text-underline-offset: 4px; }
-    .popular-guides a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
-
-    .portfolio {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      padding: 28px 0;
-      border-bottom: 1px solid var(--line);
-    }
-    .portfolio h3 { margin-bottom: 7px; }
-    .portfolio p {
-      max-width: 520px;
-      margin: 0;
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.6;
-    }
-    .portfolio-link {
-      display: inline-flex;
-      flex: 0 0 auto;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      min-height: 48px;
-      padding: 0 18px;
-      border-radius: 6px;
-      background: var(--ink);
-      color: #fff;
-      font-size: 14px;
-      font-weight: 700;
-      text-decoration: none;
-      transition: background .18s ease, transform .18s ease;
-    }
-    .portfolio-link:hover { background: var(--ink-2); }
-    .portfolio-link:active { transform: translateY(1px); }
-    .portfolio-link svg { width: 19px; height: 19px; }
-
-    .review-guide {
-      padding: 28px 0;
-      border-bottom: 1px solid var(--line);
-    }
-    .review-guide h3 { margin-bottom: 8px; }
-    .review-guide > p {
-      margin: 0 0 16px;
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.6;
-    }
-    .review-action {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      min-height: 52px;
-      margin-bottom: 18px;
-      padding: 0 20px;
-      border-radius: 6px;
-      background: var(--rose);
-      color: #fff;
-      font-size: 14px;
-      font-weight: 700;
-      text-decoration: none;
-      box-shadow: 0 8px 22px rgba(231,111,102,.18);
-      transition: background .18s ease, transform .18s ease;
-    }
-    .review-action:hover { background: var(--rose-dark); }
-    .review-action:active { transform: translateY(1px); }
-    .review-action svg { width: 18px; height: 18px; }
-    .review-prompts {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0 28px;
-      margin: 0;
-      padding-left: 24px;
-    }
-    .review-prompts li {
-      padding: 10px 4px 10px 3px;
-      border-top: 1px solid var(--line);
-      color: var(--ink-2);
-      font-size: 14px;
-      line-height: 1.55;
-    }
-    .review-prompts li::marker {
-      color: var(--rose-dark);
-      font-weight: 700;
-    }
-
-    .info-grid { display: grid; gap: 0; }
-    .info-section {
-      padding: 28px 0;
-      border-bottom: 1px solid var(--line);
-    }
-    .address {
-      margin: 0;
-      font-size: 17px;
-      font-weight: 650;
-      line-height: 1.55;
-    }
-    .address a { color: inherit; text-decoration: none; }
-    .address a:hover { text-decoration: underline; }
-    .address-note { margin: 7px 0 17px; color: var(--muted); font-size: 14px; }
-    .text-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: var(--rose-dark);
-      border: 0;
-      background: transparent;
-      padding: 0;
-      font-weight: 700;
-      text-decoration: underline;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 4px;
-      cursor: pointer;
-    }
-    .text-link svg { width: 17px; height: 17px; }
-
-    .hours { margin: 0; }
-    .hours-row {
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-      padding: 12px 0;
-      border-top: 1px solid var(--line);
-      font-size: 14px;
-    }
-    .hours-row:last-child { border-bottom: 1px solid var(--line); }
-    .hours-row dt { color: var(--muted); }
-    .hours-row dd { margin: 0; font-weight: 700; text-align: right; }
-
-    .notes { display: grid; gap: 18px; }
-    .note {
-      display: grid;
-      grid-template-columns: 42px 1fr;
-      gap: 13px;
-      align-items: start;
-    }
-    .note-icon {
-      width: 42px;
-      height: 42px;
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      background: var(--soft-rose);
-      color: var(--rose-dark);
-    }
-    .note-icon svg { width: 21px; height: 21px; }
-    .note strong { display: block; margin: 1px 0 3px; font-size: 14px; }
-    .note p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
-
-    .instagram {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 18px;
-    }
-    .instagram p { margin: 0; color: var(--muted); font-size: 13px; }
-    .instagram strong,
-    .instagram .phone-number {
-      display: block;
-      margin-top: 3px;
-      color: var(--ink);
-      font-size: 16px;
-      font-weight: 700;
-    }
-    .instagram .phone-number {
-      width: fit-content;
-      min-height: 44px;
-      padding: 10px 0;
-      text-decoration: underline;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 4px;
-      touch-action: manipulation;
-    }
-    .instagram + .instagram {
-      margin-top: 16px;
-      padding-top: 16px;
-      border-top: 1px solid var(--line);
-    }
-    .contact-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      margin-top: 18px;
-    }
-    .rewards-value {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 16px;
-      margin-bottom: 18px;
-      padding: 14px 16px;
-      background: var(--soft-rose);
-      border-radius: 4px;
-    }
-    .rewards-value strong {
-      color: var(--rose-dark);
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: 27px;
-      font-weight: 600;
-      line-height: 1;
-    }
-    .rewards-value span {
-      color: var(--ink-2);
-      font-size: 12px;
-      font-weight: 700;
-      text-align: right;
-    }
-    .rewards-list {
-      display: grid;
-      gap: 0;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-    .rewards-list li {
-      padding: 12px 0;
-      border-top: 1px solid var(--line);
-    }
-    .rewards-list li:last-child { border-bottom: 1px solid var(--line); }
-    .rewards-list strong {
-      display: block;
-      margin-bottom: 3px;
-      color: var(--ink);
-      font-size: 14px;
-    }
-    .rewards-list span {
-      display: block;
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 1.55;
-    }
-    .top-up-tiers {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 6px 14px;
-      margin-top: 8px;
-      color: var(--ink-2);
-      font-size: 12px;
-      font-weight: 700;
-    }
-    .care-list {
-      display: grid;
-      gap: 11px;
-      margin: 0;
-      padding: 0;
-      list-style: none;
-    }
-    .care-list li {
-      position: relative;
-      padding-left: 22px;
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.55;
-    }
-    .care-list li::before {
-      content: "";
-      position: absolute;
-      left: 2px;
-      top: .63em;
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--rose);
-    }
-
-    .booking-bar {
-      position: static;
-      padding: 10px 16px max(10px, env(safe-area-inset-bottom));
-      background: rgba(255,255,255,.96);
-      border-top: 1px solid var(--line);
-      box-shadow: 0 -12px 30px rgba(23,52,49,.08);
-    }
-    .booking-bar a {
-      width: min(100%, 520px);
-      min-height: 52px;
-      margin: 0 auto;
-      background: var(--rose);
-      color: white;
-      border-radius: 6px;
-    }
-
-    .toast {
-      position: fixed;
-      z-index: 20;
-      left: 50%;
-      bottom: 82px;
-      transform: translate(-50%, 14px);
-      width: max-content;
-      max-width: calc(100vw - 32px);
-      padding: 10px 16px;
-      border-radius: 4px;
-      background: #0e2623;
-      color: #fff;
-      font-size: 13px;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity .2s ease, transform .2s ease;
-    }
-    .toast.show { opacity: 1; transform: translate(-50%, 0); }
-
-    .menu-dialog {
-      width: min(960px, calc(100vw - 24px));
-      max-height: calc(100svh - 24px);
-      margin: auto;
-      padding: 0;
-      overflow: hidden;
-      border: 0;
-      border-radius: 8px;
-      box-shadow: 0 24px 70px rgba(9, 28, 26, .28);
-      background: #f8f3e7;
-    }
-    .menu-dialog::backdrop { background: rgba(9, 28, 26, .76); }
-    .menu-dialog-inner {
-      position: relative;
-      max-height: calc(100svh - 24px);
-      overflow: auto;
-      overscroll-behavior: contain;
-    }
-    .menu-dialog img {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-    .menu-dialog picture + picture img { border-top: 12px solid #f8f3e7; }
-    .menu-close {
-      position: sticky;
-      z-index: 2;
-      top: 12px;
-      float: right;
-      width: 42px;
-      height: 42px;
-      margin: 12px 12px -54px 0;
-      display: grid;
-      place-items: center;
-      border: 0;
-      border-radius: 50%;
-      background: rgba(23, 52, 49, .94);
-      color: #fff;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, .22);
-      cursor: pointer;
-    }
-    .menu-close svg { width: 20px; height: 20px; }
-
-    svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-
-    @media (max-width: 559px) {
-      .portfolio { align-items: stretch; flex-direction: column; gap: 18px; }
-      .portfolio-link { width: 100%; }
-      .review-action { width: 100%; }
-      .review-prompts { grid-template-columns: 1fr; }
-    }
-
-    @media (min-width: 760px) {
-      body { padding: 36px; }
-      .page { min-height: calc(100vh - 72px); box-shadow: var(--shadow); }
-      .hero { padding: 58px 64px 62px; }
-      .content { padding: 44px 64px 58px; }
-      .info-grid { grid-template-columns: 1fr 1fr; column-gap: 54px; }
-      .info-section:nth-child(1), .info-section:nth-child(2) { padding-top: 34px; }
-      .info-section:nth-child(odd) { padding-right: 18px; }
-      .booking-bar { padding: 0 64px 58px; border: 0; box-shadow: none; }
-      .booking-bar a { margin: 0; width: 260px; }
-      .toast { bottom: 28px; }
-    }
-
-    @media (min-width: 1020px) {
-      .page { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); grid-template-rows: auto auto; }
-      .hero { grid-row: 1 / 3; min-height: calc(100vh - 72px); display: flex; align-items: center; }
-      .quick-actions, .content, .booking-bar { grid-column: 2; }
-      .content { padding-bottom: 30px; }
-      .booking-bar { align-self: end; }
-      .info-grid { column-gap: 38px; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { transition: none !important; }
+    :root{--ink: #173431;--ink-2: #244743;--paper: #ffffff;--wash: #f5f7f5;--rose: #b34039;--rose-dark: #94312c;--soft-rose: #fff0ed;--line: #dce4e1;--muted: #52635f;--shadow: 0 18px 44px rgba(19,47,44,.13);}
+    *{box-sizing: border-box;}
+    html{scroll-behavior: smooth;}
+    body{margin: 0;min-width: 320px;background: var(--wash);color: var(--ink);font-family: "Manrope",system-ui,sans-serif;-webkit-font-smoothing: antialiased;}
+    a,button{-webkit-tap-highlight-color: transparent;}
+    a{color: inherit;}
+    button{font: inherit;}
+    .page{min-height: 100svh;max-width: 1180px;margin: 0 auto;background: var(--paper);}
+    .hero{position: relative;overflow: hidden;padding: max(30px,env(safe-area-inset-top)) 24px 34px;background: var(--ink);color: white;}
+    .hero::before,.hero::after{content: "";position: absolute;border: 1px solid rgba(255,255,255,.14);border-radius: 50%;pointer-events: none;}
+    .hero::before{width: 250px;height: 250px;right: -126px;top: -106px;}
+    .hero::after{width: 160px;height: 160px;right: -62px;top: -40px;}
+    .hero-inner{position: relative;z-index: 1;max-width: 680px;}
+    .location{display: flex;align-items: center;gap: 8px;margin: 0 0 18px;color: #cce0dc;font-size: 12px;font-weight: 700;letter-spacing: .16em;text-transform: uppercase;}
+    .location svg{width: 15px;height: 15px;color: #ffaaa2;}
+    h1{max-width: 620px;margin: 0;font-family: "Cormorant Garamond",Georgia,serif;font-size: clamp(45px,11vw,74px);font-weight: 600;line-height: .92;letter-spacing: -.035em;text-wrap: balance;}
+    .hero-copy{max-width: 520px;margin: 20px 0 25px;color: #e0ebe8;font-size: 16px;line-height: 1.65;}
+    .primary-action,.small-action,.booking-bar a{display: inline-flex;align-items: center;justify-content: center;gap: 10px;text-decoration: none;font-weight: 700;transition: background .18s ease,transform .18s ease;}
+    .primary-action{min-height: 54px;padding: 0 22px;background: var(--rose);color: #fff;border-radius: 6px;box-shadow: 0 8px 24px rgba(231,111,102,.22);}
+    .primary-action:hover{background: var(--rose-dark);}
+    .primary-action:active,.small-action:active,.booking-bar a:active{transform: translateY(1px);}
+    .primary-action svg,.small-action svg{width: 19px;height: 19px;}
+    .emergency-action{display: flex;align-items: center;width: fit-content;margin-top: 16px;color: #fff;font-size: 14px;font-weight: 700;text-underline-offset: 4px;}
+    .emergency-action::before{content: "";width: 8px;height: 8px;margin-right: 9px;border-radius: 50%;background: #ffaaa2;box-shadow: 0 0 0 4px rgba(255,170,162,.14);}
+    .emergency-action:hover{color: #ffd2ce;}
+    .quick-actions{display: grid;grid-template-columns: repeat(3,1fr);border-bottom: 1px solid var(--line);background: #fff;}
+    .small-action{min-height: 78px;padding: 10px 8px;border-right: 1px solid var(--line);border-bottom: 1px solid var(--line);color: var(--ink);font-size: 13px;text-align: center;}
+    .small-action:nth-child(3n){border-right: 0;}
+    .small-action:nth-last-child(-n + 3){border-bottom: 0;}
+    .small-action svg{color: var(--rose-dark);}
+    .small-action:hover{background: var(--soft-rose);}
+    .small-action.menu-trigger{border-top: 0;border-left: 0;background: #fff;cursor: pointer;}
+    .small-action.menu-trigger:hover{background: var(--soft-rose);}
+    .wifi-line{display:flex;justify-content:space-between;gap:12px;margin:0;padding:10px 0;border-top:1px solid var(--line);font-size:16px;}
+    .wifi-line .wifi-label{font-size:13px;}
+    .wifi-pass{letter-spacing:.02em;}
+    .wifi-line-btn{width:100%;border-left:0;border-right:0;border-bottom:0;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer;align-items:center;}
+    .wifi-line-btn .wifi-copy{margin-left:8px;}
+    .wifi-btn{display:block;width:100%;min-height:48px;margin:12px 0 4px;border:0;border-radius:999px;background:var(--rose-dark);color:#fff;font-size:16px;font-weight:700;cursor:pointer;}
+    .wifi-btn:active{opacity:.85;}
+    .wifi-steps{margin:10px 0 0;padding-left:20px;color:var(--muted);font-size:14px;line-height:1.6;}
+    .wifi-qr{display:flex;align-items:center;gap:14px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);}
+    .wifi-qr img{flex:0 0 auto;width:110px;height:110px;}
+    .wifi-qr p{margin:0;color:var(--muted);font-size:13px;line-height:1.55;}
+    .wifi-row{display: flex;align-items: center;justify-content: space-between;gap: 16px;width: 100%;padding: 13px 0;border: 0;border-top: 1px solid var(--line);background: transparent;color: inherit;text-align: left;cursor: pointer;}
+    .wifi-row:hover .wifi-value{color: var(--rose-dark);}
+    .wifi-label{display: block;color: var(--muted);font-size: 12px;font-weight: 600;}
+    .wifi-value{display: block;margin-top: 2px;font-size: 16px;font-weight: 700;}
+    .wifi-copy{display: inline-flex;flex: 0 0 auto;align-items: center;gap: 7px;color: var(--rose-dark);font-size: 13px;font-weight: 700;text-decoration: underline;text-decoration-thickness: 1px;text-underline-offset: 4px;}
+    .wifi-copy svg{width: 15px;height: 15px;}
+    .wifi-note{margin: 10px 0 0;color: var(--muted);font-size: 13px;line-height: 1.55;}
+    .content{padding: 34px 24px 42px;}
+    .intro{padding-bottom: 26px;border-bottom: 1px solid var(--line);}
+    .eyebrow{margin: 0 0 6px;color: var(--rose-dark);font-size: 12px;font-weight: 700;letter-spacing: .14em;text-transform: uppercase;}
+    h2,h3{font-family: "Cormorant Garamond",Georgia,serif;color: var(--ink);font-weight: 600;}
+    h2{margin: 0;font-size: 36px;line-height: 1;}
+    .section-title,h3{margin: 0 0 14px;font-size: 29px;}
+    .intro p:last-child{max-width: 650px;margin: 12px 0 0;color: var(--muted);font-size: 15px;line-height: 1.7;}
+    .popular-guides{padding: 26px 0;border-block: 1px solid var(--line);}
+    .popular-grid{display: grid;grid-template-columns: repeat(auto-fit,minmax(min(100%,240px),1fr));gap: 14px;margin: 20px 0;}
+    .popular-grid a{padding: 18px;background: var(--paper);border: 1px solid var(--line);border-radius: 18px;text-decoration: none;}
+    .popular-grid a:hover,.popular-grid a:focus-visible{border-color: var(--ink-2);}
+    .popular-grid h3{margin-bottom: 8px;font-size: 24px;line-height: 1.1;}
+    .popular-grid p{margin: 0;color: var(--ink-2);font-size: 14px;line-height: 1.6;}
+    .popular-guides > a{font-weight: 700;text-underline-offset: 4px;}
+    .popular-guides a:focus-visible{outline: 3px solid var(--ink);outline-offset: 3px;}
+    .portfolio{display: flex;align-items: center;justify-content: space-between;gap: 24px;padding: 28px 0;border-bottom: 1px solid var(--line);}
+    .portfolio h2{margin-bottom: 7px;}
+    .portfolio p{max-width: 520px;margin: 0;color: var(--muted);font-size: 14px;line-height: 1.6;}
+    .portfolio-link{display: inline-flex;flex: 0 0 auto;align-items: center;justify-content: center;gap: 9px;min-height: 48px;padding: 0 18px;border-radius: 6px;background: var(--ink);color: #fff;font-size: 14px;font-weight: 700;text-decoration: none;transition: background .18s ease,transform .18s ease;}
+    .portfolio-link:hover{background: var(--ink-2);}
+    .portfolio-link:active{transform: translateY(1px);}
+    .portfolio-link svg{width: 19px;height: 19px;}
+    .review-guide{padding: 28px 0;border-bottom: 1px solid var(--line);}
+    .review-guide h2{margin-bottom: 8px;}
+    .review-guide > p{margin: 0 0 16px;color: var(--muted);font-size: 14px;line-height: 1.6;}
+    .review-action{display: inline-flex;align-items: center;justify-content: center;gap: 10px;min-height: 52px;margin-bottom: 18px;padding: 0 20px;border-radius: 6px;background: var(--rose);color: #fff;font-size: 14px;font-weight: 700;text-decoration: none;box-shadow: 0 8px 22px rgba(231,111,102,.18);transition: background .18s ease,transform .18s ease;}
+    .review-action:hover{background: var(--rose-dark);}
+    .review-action:active{transform: translateY(1px);}
+    .review-action svg{width: 18px;height: 18px;}
+    .review-prompts{display: grid;grid-template-columns: repeat(2,minmax(0,1fr));gap: 0 28px;margin: 0;padding-left: 24px;}
+    .review-prompts li{padding: 10px 4px 10px 3px;border-top: 1px solid var(--line);color: var(--ink-2);font-size: 14px;line-height: 1.55;}
+    .review-prompts li::marker{color: var(--rose-dark);font-weight: 700;}
+    .info-grid{display: grid;gap: 0;}
+    .info-section{padding: 28px 0;border-bottom: 1px solid var(--line);}
+    .address{margin: 0;font-size: 17px;font-weight: 650;line-height: 1.55;}
+    .address a{color: inherit;text-decoration: none;}
+    .address a:hover{text-decoration: underline;}
+    .address-note{margin: 7px 0 17px;color: var(--muted);font-size: 14px;}
+    .text-link{display: inline-flex;align-items: center;gap: 8px;color: var(--rose-dark);border: 0;background: transparent;padding: 0;font-weight: 700;text-decoration: underline;text-decoration-thickness: 1px;text-underline-offset: 4px;cursor: pointer;}
+    .text-link svg{width: 17px;height: 17px;}
+    .hours{margin: 0;}
+    .hours-row{display: flex;justify-content: space-between;gap: 20px;padding: 12px 0;border-top: 1px solid var(--line);font-size: 14px;}
+    .hours-row:last-child{border-bottom: 1px solid var(--line);}
+    .hours-row dt{color: var(--muted);}
+    .hours-row dd{margin: 0;font-weight: 700;text-align: right;}
+    .notes{display: grid;gap: 18px;}
+    .note{display: grid;grid-template-columns: 42px 1fr;gap: 13px;align-items: start;}
+    .note-icon{width: 42px;height: 42px;display: grid;place-items: center;border-radius: 50%;background: var(--soft-rose);color: var(--rose-dark);}
+    .note-icon svg{width: 21px;height: 21px;}
+    .note strong{display: block;margin: 1px 0 3px;font-size: 14px;}
+    .note p{margin: 0;color: var(--muted);font-size: 13px;line-height: 1.55;}
+    .instagram{display: flex;align-items: center;justify-content: space-between;gap: 18px;}
+    .instagram p{margin: 0;color: var(--muted);font-size: 13px;}
+    .instagram strong,.instagram .phone-number{display: block;margin-top: 3px;color: var(--ink);font-size: 16px;font-weight: 700;}
+    .instagram .phone-number{width: fit-content;min-height: 44px;padding: 10px 0;text-decoration: underline;text-decoration-thickness: 1px;text-underline-offset: 4px;touch-action: manipulation;}
+    .instagram + .instagram{margin-top: 16px;padding-top: 16px;border-top: 1px solid var(--line);}
+    .contact-actions{display: flex;flex-wrap: wrap;gap: 16px;margin-top: 18px;}
+    .rewards-value{display: flex;align-items: baseline;justify-content: space-between;gap: 16px;margin-bottom: 18px;padding: 14px 16px;background: var(--soft-rose);border-radius: 4px;}
+    .rewards-value strong{color: var(--rose-dark);font-family: "Cormorant Garamond",Georgia,serif;font-size: 27px;font-weight: 600;line-height: 1;}
+    .rewards-value span{color: var(--ink-2);font-size: 12px;font-weight: 700;text-align: right;}
+    .rewards-list{display: grid;gap: 0;margin: 0;padding: 0;list-style: none;}
+    .rewards-list li{padding: 12px 0;border-top: 1px solid var(--line);}
+    .rewards-list li:last-child{border-bottom: 1px solid var(--line);}
+    .rewards-list strong{display: block;margin-bottom: 3px;color: var(--ink);font-size: 14px;}
+    .rewards-list span{display: block;color: var(--muted);font-size: 13px;line-height: 1.55;}
+    .top-up-tiers{display: grid;grid-template-columns: repeat(2,minmax(0,1fr));gap: 6px 14px;margin-top: 8px;color: var(--ink-2);font-size: 12px;font-weight: 700;}
+    .care-list{display: grid;gap: 11px;margin: 0;padding: 0;list-style: none;}
+    .care-list li{position: relative;padding-left: 22px;color: var(--muted);font-size: 14px;line-height: 1.55;}
+    .care-list li::before{content: "";position: absolute;left: 2px;top: .63em;width: 7px;height: 7px;border-radius: 50%;background: var(--rose);}
+    .booking-bar{position: static;padding: 10px 16px max(10px,env(safe-area-inset-bottom));background: rgba(255,255,255,.96);border-top: 1px solid var(--line);box-shadow: 0 -12px 30px rgba(23,52,49,.08);}
+    .booking-bar a{width: min(100%,520px);min-height: 52px;margin: 0 auto;background: var(--rose);color: white;border-radius: 6px;}
+    .toast{position: fixed;z-index: 20;left: 50%;bottom: 82px;transform: translate(-50%,14px);width: max-content;max-width: calc(100vw - 32px);padding: 10px 16px;border-radius: 4px;background: #0e2623;color: #fff;font-size: 13px;opacity: 0;pointer-events: none;transition: opacity .2s ease,transform .2s ease;}
+    .toast.show{opacity: 1;transform: translate(-50%,0);}
+    .menu-dialog{width: min(960px,calc(100vw - 24px));max-height: calc(100svh - 24px);margin: auto;padding: 0;overflow: hidden;border: 0;border-radius: 8px;box-shadow: 0 24px 70px rgba(9,28,26,.28);background: #f8f3e7;}
+    .menu-dialog::backdrop{background: rgba(9,28,26,.76);}
+    .menu-dialog-inner{position: relative;max-height: calc(100svh - 24px);overflow: auto;overscroll-behavior: contain;}
+    .menu-dialog img{display: block;width: 100%;height: auto;}
+    .menu-dialog picture + picture img{border-top: 12px solid #f8f3e7;}
+    .menu-close{position: sticky;z-index: 2;top: 12px;float: right;width: 42px;height: 42px;margin: 12px 12px -54px 0;display: grid;place-items: center;border: 0;border-radius: 50%;background: rgba(23,52,49,.94);color: #fff;box-shadow: 0 4px 16px rgba(0,0,0,.22);cursor: pointer;}
+    .menu-close svg{width: 20px;height: 20px;}
+    svg{fill: none;stroke: currentColor;stroke-width: 1.8;stroke-linecap: round;stroke-linejoin: round;}
+    @media (max-width: 559px){.portfolio{align-items: stretch;flex-direction: column;gap: 18px;}
+    .portfolio-link{width: 100%;}
+    .review-action{width: 100%;}
+    .review-prompts{grid-template-columns: 1fr;}
+    }
+    @media (min-width: 760px){body{padding: 36px;}
+    .page{min-height: calc(100vh - 72px);box-shadow: var(--shadow);}
+    .hero{padding: 58px 64px 62px;}
+    .content{padding: 44px 64px 58px;}
+    .info-grid{grid-template-columns: 1fr 1fr;column-gap: 54px;}
+    .info-section:nth-child(1),.info-section:nth-child(2){padding-top: 34px;}
+    .info-section:nth-child(odd){padding-right: 18px;}
+    .booking-bar{padding: 0 64px 58px;border: 0;box-shadow: none;}
+    .booking-bar a{margin: 0;width: 260px;}
+    .toast{bottom: 28px;}
+    }
+    @media (min-width: 1020px){.page{display: grid;grid-template-columns: minmax(0,.82fr) minmax(0,1.18fr);grid-template-rows: auto auto;}
+    .hero{grid-row: 1 / 3;min-height: calc(100vh - 72px);display: flex;align-items: center;}
+    .quick-actions,.content,.booking-bar{grid-column: 2;}
+    .content{padding-bottom: 30px;}
+    .booking-bar{align-self: end;}
+    .info-grid{column-gap: 38px;}
+    }
+    @media (prefers-reduced-motion: reduce){html{scroll-behavior: auto;}
+    *,*::before,*::after{transition: none !important;}
+    }
+    :focus-visible{outline:3px solid #173431;outline-offset:2px;box-shadow:0 0 0 3px white}
+    body{overflow-wrap:anywhere}
+    th{overflow-wrap:normal}
+    .hours-row[hidden]{display:none}
+    .hours{border-bottom:1px solid var(--line)}
+    .hours-row:last-child{border-bottom:0}
+    .section-title{line-height:1.12}
+    @media(max-width:559px){.quick-actions{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .small-action{flex-direction:column;gap:6px}
+    .wifi-line,.hours-row{flex-wrap:wrap;gap:6px}
+    #holiday-hours dd{text-align:left}
+    .text-link{min-height:36px}
     }
   </style>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "NailSalon",
-    "@id": "https://elominails.com/#salon",
-    "name": "Elomi Nails",
-    "url": "https://elominails.com/",
-    "telephone": "+1-352-352-8606",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "307 N US Hwy 27 N, Suite C",
-      "addressLocality": "Minneola",
-      "addressRegion": "FL",
-      "postalCode": "34715",
-      "addressCountry": "US"
-    },
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday"
-        ],
-        "opens": "09:30",
-        "closes": "19:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": "Sunday",
-        "opens": "10:30",
-        "closes": "18:00"
-      }
-    ],
-    "specialOpeningHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-24",
-        "validThrough": "2026-12-24",
-        "opens": "09:30",
-        "closes": "16:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-25",
-        "validThrough": "2026-12-25",
-        "opens": "00:00",
-        "closes": "00:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2026-12-31",
-        "validThrough": "2026-12-31",
-        "opens": "09:30",
-        "closes": "16:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "validFrom": "2027-01-01",
-        "validThrough": "2027-01-01",
-        "opens": "00:00",
-        "closes": "00:00"
-      }
-    ],
-    "areaServed": [
-      "Minneola",
-      "Clermont",
-      "Montverde",
-      "Groveland",
-      "Howey-in-the-Hills",
-      "Astatula",
-      "Ferndale"
-    ],
-    "hasMap": "https://www.google.com/maps/dir/?api=1&destination=307%20N%20US%20Highway%2027%20N%20Ste%20C%2C%20Minneola%2C%20FL%2034715%2C%20United%20States",
-    "sameAs": [
-      "https://www.facebook.com/p/ElomiNails-61594607686033/",
-      "https://www.instagram.com/elominails"
-    ]
-  }
-  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"NailSalon","@id":"https://elominails.com/#salon","name":"Elomi Nails","url":"https://elominails.com/","telephone":"+1-352-352-8606","address":{"@type":"PostalAddress","streetAddress":"307 N US Hwy 27 N, Suite C","addressLocality":"Minneola","addressRegion":"FL","postalCode":"34715","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:30","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:30","closes":"18:00"}],"specialOpeningHoursSpecification":[{"@type":"OpeningHoursSpecification","validFrom":"2026-12-24","validThrough":"2026-12-24","opens":"09:30","closes":"16:00"},{"@type":"OpeningHoursSpecification","validFrom":"2026-12-25","validThrough":"2026-12-25","opens":"00:00","closes":"00:00"},{"@type":"OpeningHoursSpecification","validFrom":"2026-12-31","validThrough":"2026-12-31","opens":"09:30","closes":"16:00"},{"@type":"OpeningHoursSpecification","validFrom":"2027-01-01","validThrough":"2027-01-01","opens":"00:00","closes":"00:00"}],"areaServed":["Minneola","Clermont","Montverde","Groveland","Howey-in-the-Hills","Astatula","Ferndale"],"hasMap":"https://www.google.com/maps/dir/?api=1&destination=307%20N%20US%20Highway%2027%20N%20Ste%20C%2C%20Minneola%2C%20FL%2034715%2C%20United%20States","sameAs":["https://www.facebook.com/p/ElomiNails-61594607686033/","https://www.instagram.com/elominails"]}</script>
 </head>
 <body>
   <main class="page">
@@ -752,7 +204,7 @@
           Book an appointment
           <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
         </a>
-        <a class="emergency-action" href="https://book.mase.cloud?custId=ELOMINAILS&amp;compId=588197880028332032&amp;compCode=001" target="_blank" rel="noopener noreferrer">Emergency booking</a>
+        <a class="emergency-action" href="https://book.mase.cloud?custId=ELOMINAILS&amp;compId=588197880028332032&amp;compCode=001" target="_blank" rel="noopener noreferrer">Check appointment times online</a>
       </div>
     </section>
 
@@ -761,7 +213,7 @@
         <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
         Book
       </a>
-      <button class="small-action menu-trigger" type="button" data-menu-open aria-haspopup="dialog" aria-controls="menu-dialog">
+      <button class="small-action menu-trigger" type="button" aria-label="Menu: view service prices" data-menu-open aria-haspopup="dialog" aria-controls="menu-dialog">
         <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h10"/><circle cx="2" cy="5" r=".5"/><circle cx="2" cy="12" r=".5"/><circle cx="2" cy="19" r=".5"/></svg>
         Menu
       </button>
@@ -829,7 +281,7 @@
       <section class="portfolio" aria-labelledby="portfolio-heading">
         <div>
           <p class="eyebrow">Nail portfolio</p>
-          <h3 id="portfolio-heading">See Sam’s latest work</h3>
+          <h2 class="section-title" id="portfolio-heading">See Sam’s latest work</h2>
           <p>Browse recent sets, shapes, and nail art for inspiration before your appointment.</p>
         </div>
         <a class="portfolio-link" href="https://www.instagram.com/_u/samnails66" target="_blank" rel="noopener noreferrer" aria-label="View Sam's nail portfolio on Instagram at samnails66">
@@ -839,7 +291,7 @@
       </section>
 
       <section class="review-guide" aria-labelledby="review-guide-heading">
-        <h3 id="review-guide-heading">A few ideas for your review</h3>
+        <h2 class="section-title" id="review-guide-heading">A few ideas for your review</h2>
         <p>Not sure what to write? Share any details that feel meaningful to you.</p>
         <a class="review-action" href="https://search.google.com/local/writereview?placeid=ChIJA_Gc2XuP54gRtg4RqxNpniU" target="_blank" rel="noopener noreferrer">
           <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-2.9-5.6 2.9 1.1-6.2L3 9.6l6.2-.9Z"/></svg>
@@ -857,7 +309,7 @@
 
       <div class="info-grid">
         <section class="info-section" aria-labelledby="visit-heading">
-          <h3 id="visit-heading">Visit</h3>
+          <h2 class="section-title" id="visit-heading">Visit</h2>
           <p class="address"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=307%20N%20US%20Highway%2027%20N%20Ste%20C%2C%20Minneola%2C%20FL%2034715%2C%20United%20States" target="_blank" rel="noopener noreferrer" aria-label="Get directions to Elomi Nails on Google Maps">Elomi Nails · Suite C<br>307 N US Highway 27 N<br>Minneola, FL 34715</a></p>
           <p class="address-note">Parking is available in front of and behind the plaza.</p>
           <button class="text-link" type="button" data-copy="307 N US Highway 27 N, Ste C, Minneola, FL 34715" data-message="Address copied">
@@ -867,16 +319,16 @@
         </section>
 
         <section class="info-section" aria-labelledby="hours-heading">
-          <h3 id="hours-heading">Hours</h3>
+          <h2 class="section-title" id="hours-heading">Hours</h2>
           <dl class="hours">
             <div class="hours-row"><dt>Monday–Saturday</dt><dd>9:30 AM–7:00 PM</dd></div>
             <div class="hours-row"><dt>Sunday</dt><dd>10:30 AM–6:00 PM</dd></div>
-            <div class="hours-row"><dt>Holiday hours</dt><dd>Dec 24 &amp; Dec 31: 9:30 AM–4:00 PM · Closed Dec 25 &amp; Jan 1</dd></div>
+            <div class="hours-row" id="holiday-hours" hidden><dt>Holiday hours</dt><dd><span>Dec 31, 2026: 9:30 AM–4:00 PM · </span>Closed Jan 1, 2027</dd></div>
           </dl>
         </section>
 
         <section class="info-section" aria-labelledby="know-heading">
-          <h3 id="know-heading">Good to know</h3>
+          <h2 class="section-title" id="know-heading">Good to know</h2>
           <div class="notes">
             <div class="note">
               <span class="note-icon" aria-hidden="true">
@@ -900,7 +352,7 @@
         </section>
 
         <section class="info-section" id="guest-wifi" aria-labelledby="wifi-heading">
-          <h3 id="wifi-heading">Guest WiFi</h3>
+          <h2 class="section-title" id="wifi-heading">Guest WiFi</h2>
           <p class="wifi-line"><span class="wifi-label">Network</span> <strong>Elomi Nails Guest</strong></p>
           <button class="wifi-line wifi-line-btn" type="button" data-copy="Showyoursmile" data-message="Password copied. Open Settings › Wi-Fi › Elomi Nails Guest and paste."><span class="wifi-label">Password</span> <span><strong class="wifi-pass">Showyoursmile</strong> <span class="wifi-copy">Copy</span></span></button>
           <button class="wifi-btn" type="button" data-copy="Showyoursmile" data-message="Password copied. Open Settings › Wi-Fi › Elomi Nails Guest and paste.">Copy Wi-Fi password</button>
@@ -916,7 +368,7 @@
         </section>
 
         <section class="info-section" aria-labelledby="contact-heading">
-          <h3 id="contact-heading">Contact Elomi Nails</h3>
+          <h2 class="section-title" id="contact-heading">Contact Elomi Nails</h2>
           <div class="instagram">
             <div><p>Salon updates on Instagram</p><strong>@elominails</strong></div>
             <a class="text-link" href="https://www.instagram.com/_u/elominails" target="_blank" rel="noopener noreferrer" aria-label="Visit Elomi Nails on Instagram at elominails">View</a>
@@ -926,7 +378,7 @@
               <p>Call or text the salon with questions</p>
               <a class="phone-number" href="tel:+13523528606" target="_blank" rel="noopener" aria-label="Call Elomi Nails at 352-352-8606">352-352-8606</a>
             </div>
-            <button class="text-link" type="button" data-copy="352-352-8606" data-message="Phone number copied">Copy</button>
+            <button class="text-link" type="button" aria-label="Copy phone number" data-copy="352-352-8606" data-message="Phone number copied">Copy</button>
           </div>
           <div class="contact-actions">
             <button class="text-link" type="button" data-save-contact>
@@ -937,7 +389,7 @@
         </section>
 
         <section class="info-section" aria-labelledby="rewards-heading">
-          <h3 id="rewards-heading">Rewards</h3>
+          <h2 class="section-title" id="rewards-heading">Rewards</h2>
           <div class="rewards-value">
             <strong>100 points = $1</strong>
             <span>Redeem your points toward any service</span>
@@ -963,7 +415,7 @@
         </section>
 
         <section class="info-section" aria-labelledby="care-heading">
-          <h3 id="care-heading">Keep your nails looking fresh</h3>
+          <h2 class="section-title" id="care-heading">Keep your nails looking fresh</h2>
           <ul class="care-list">
             <li>Apply cuticle oil daily to keep nails and skin hydrated.</li>
             <li>Wear gloves for cleaning, dishes, and harsh chemicals.</li>
@@ -991,6 +443,28 @@
 
   <div class="toast" role="status" aria-live="polite"></div>
 
+  <script>
+    // Both holiday midnights in Minneola fall in Eastern Standard Time.
+    (() => {
+      const row = document.getElementById('holiday-hours');
+      const jan1 = Date.parse('2027-01-01T00:00:00-05:00');
+      const jan2 = Date.parse('2027-01-02T00:00:00-05:00');
+      let timer;
+      function refreshHours() {
+        clearTimeout(timer);
+        const now = Date.now();
+        row.hidden = now >= jan2;
+        row.querySelector('span').hidden = now >= jan1;
+        if (!row.hidden) {
+          const next = now < jan1 ? jan1 : jan2;
+          timer = setTimeout(refreshHours, Math.min(next - now, 86400000));
+        }
+      }
+      refreshHours();
+      window.addEventListener('pageshow', refreshHours);
+      document.addEventListener('visibilitychange', refreshHours);
+    })();
+  </script>
   <script>
     const toast = document.querySelector('.toast');
     const menuDialog = document.querySelector('#menu-dialog');
