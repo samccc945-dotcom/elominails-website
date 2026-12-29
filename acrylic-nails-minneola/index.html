@@ -72,6 +72,7 @@
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
     }
+    .svc-time{display:block;font-size:.875em;font-weight:400;color:#5f5650;white-space:nowrap;}
   </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"NailSalon","name":"Elomi Nails","url":"https://elominails.com/","telephone":"+1-352-352-8606","address":{"@type":"PostalAddress","streetAddress":"307 N US Hwy 27 N, Suite C","addressLocality":"Minneola","addressRegion":"FL","postalCode":"34715","addressCountry":"US"},"specialOpeningHoursSpecification":[{"@type":"OpeningHoursSpecification","validFrom":"2026-12-24","validThrough":"2026-12-24","opens":"09:30","closes":"16:00"},{"@type":"OpeningHoursSpecification","validFrom":"2026-12-25","validThrough":"2026-12-25","opens":"00:00","closes":"00:00"},{"@type":"OpeningHoursSpecification","validFrom":"2026-12-31","validThrough":"2026-12-31","opens":"09:30","closes":"16:00"},{"@type":"OpeningHoursSpecification","validFrom":"2027-01-01","validThrough":"2027-01-01","opens":"00:00","closes":"00:00"}],"@id":"https://elominails.com/#salon","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:30","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:30","closes":"18:00"}],"areaServed":["Minneola","Clermont","Montverde","Groveland","Howey-in-the-Hills","Astatula","Ferndale"],"hasMap":"https://www.google.com/maps/dir/?api=1&destination=307%20N%20US%20Highway%2027%20N%20Ste%20C%2C%20Minneola%2C%20FL%2034715%2C%20United%20States","sameAs":["https://www.facebook.com/p/ElomiNails-61594607686033/","https://www.instagram.com/elominails"]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How long does a full set of acrylic nails take?","acceptedAnswer":{"@type":"Answer","text":"Allow about 1 hour for a full set or fill and about 1 hour and 15 minutes for a Pink & White or ombre set. Extra length, nail art or removal can add time."}},{"@type":"Question","name":"Is gel polish included with acrylic nails?","acceptedAnswer":{"@type":"Answer","text":"Yes. Gel polish is included with our Acrylic Full Set ($55+), Refill ($45+), Pink & White ($60+), Ombre Acrylic ($70+), and Color Acrylic ($60+)."}},{"@type":"Question","name":"How often should I come in for an acrylic refill?","acceptedAnswer":{"@type":"Answer","text":"Many clients schedule an acrylic refill every 2 to 3 weeks as their natural nails grow out, depending on nail growth and daily wear."}},{"@type":"Question","name":"What add-ons are available for acrylic nails?","acceptedAnswer":{"@type":"Answer","text":"Optional add-ons include Special Shape (+$5), Extra Length (+$5 for Medium, +$10 for Long, +$15 for Extra Long), French (+$10), Deep French (+$15), Ombre (+$15), Chrome (+$15), Cat Eye (+$15), Nail Repair (+$5+), and Nail Design ($5+ per nail)."}},{"@type":"Question","name":"Do you offer acrylic removal and walk-in appointments?","acceptedAnswer":{"@type":"Answer","text":"Yes. Acrylic Removal with a New Service is $10, and Acrylic Removal Only is $20. Walk-ins are welcome, and appointments are recommended."}},{"@type":"Question","name":"What nearby areas do you serve?","acceptedAnswer":{"@type":"Answer","text":"Elomi Nails is located on US Hwy 27 in Minneola, FL, serving clients from Minneola, Clermont, Montverde, Ferndale, Howey-in-the-Hills, Astatula, and Groveland."}},{"@type":"Question","name":"How much is acrylic removal, and do you charge for add-ons?","acceptedAnswer":{"@type":"Answer","text":"Acrylic Removal with a new service is $10, and Acrylic Removal Only is $20. Extra length is +$5 (medium), +$10 (long), or +$15 (extra long), a special shape is +$5, and Nail Design is $5+ per nail."}}]}]}</script>
 </head>
@@ -111,53 +112,73 @@
           <tbody>
             <tr>
               <td><strong>Acrylic Full Set</strong></td>
-              <td class="price">$55+ · 1 h</td>
+              <td class="price">$55+<span class="svc-time">1 h</span></td>
               <td>Traditional acrylic set; includes gel polish.</td>
             </tr>
             <tr>
               <td><strong>Acrylic Refill</strong></td>
-              <td class="price">$45+ · 1 h</td>
+              <td class="price">$45+<span class="svc-time">1 h</span></td>
               <td>Maintenance fill for existing acrylics; includes gel polish.</td>
             </tr>
             <tr>
               <td><strong>Pink &amp; White</strong></td>
-              <td class="price">$60+ · 1 h 15 min</td>
+              <td class="price">$60+<span class="svc-time">1 h 15 min</span></td>
               <td>Pink and white acrylic set; includes gel polish.</td>
             </tr>
             <tr>
               <td><strong>Ombre Acrylic</strong></td>
-              <td class="price">$70+ · 1 h 15 min</td>
+              <td class="price">$70+<span class="svc-time">1 h 15 min</span></td>
               <td>Ombre acrylic set; includes gel polish.</td>
             </tr>
             <tr>
               <td><strong>Color Acrylic</strong></td>
-              <td class="price">$60+ · 1 h</td>
+              <td class="price">$60+<span class="svc-time">1 h</span></td>
               <td>Color acrylic set; includes gel polish.</td>
             </tr>
             <tr>
               <td>Acrylic Removal with New Service</td>
-              <td class="price">$10 · 10 min</td>
+              <td class="price">$10<span class="svc-time">10 min</span></td>
               <td>Removal when paired with a new service.</td>
             </tr>
             <tr>
               <td>Acrylic Removal Only</td>
-              <td class="price">$20 · 20 min</td>
+              <td class="price">$20<span class="svc-time">20 min</span></td>
               <td>Standalone acrylic removal.</td>
             </tr>
             <tr>
-              <td>Special Shape / Cut Down &amp; Reshape (Short)</td>
+              <td>Special Shape</td>
               <td class="price">+$5</td>
               <td>Optional shape or length adjustment.</td>
             </tr>
             <tr>
-              <td>Extra Length (Medium / Long / Extra Long)</td>
-              <td class="price">+$5 / +$10 / +$15</td>
+              <td>Cut Down &amp; Reshape (Short)</td>
+              <td class="price">+$5</td>
+              <td>Optional shape or length adjustment.</td>
+            </tr>
+            <tr>
+              <td>Extra Length: Medium</td>
+              <td class="price">+$5</td>
               <td>Optional length upgrades.</td>
             </tr>
             <tr>
-              <td>Nail Repair / Nail Design</td>
-              <td class="price">+$5+ / $5+ per nail</td>
-              <td>Single-nail repair or custom nail art.</td>
+              <td>Extra Length: Long</td>
+              <td class="price">+$10</td>
+              <td>Optional length upgrades.</td>
+            </tr>
+            <tr>
+              <td>Extra Length: Extra Long</td>
+              <td class="price">+$15</td>
+              <td>Optional length upgrades.</td>
+            </tr>
+            <tr>
+              <td>Nail Repair</td>
+              <td class="price">+$5+</td>
+              <td>Single-nail repair.</td>
+            </tr>
+            <tr>
+              <td>Nail Design</td>
+              <td class="price">$5+ per nail</td>
+              <td>Custom nail art.</td>
             </tr>
           </tbody>
         </table>
