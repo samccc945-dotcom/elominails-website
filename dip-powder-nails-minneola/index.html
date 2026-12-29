@@ -64,7 +64,10 @@
     body{overflow-wrap:anywhere}
     th{overflow-wrap:normal}
     @media(max-width:480px){th,td{padding:10px 7px}
-    .price{white-space:normal;overflow-wrap:normal}
+    table{table-layout:fixed;}
+    th,td,.price{overflow-wrap:anywhere;}
+    th:nth-child(2){width:32%;}
+    .price{white-space:normal;}
     .header-cta,.btn{max-width:100%;white-space:normal}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
@@ -108,12 +111,12 @@
           <tbody>
             <tr>
               <td><strong>Dip on Natural Nails</strong></td>
-              <td class="price">$45</td>
+              <td class="price">$45 · 50 min</td>
               <td>Dip powder overlay on natural nails.</td>
             </tr>
             <tr>
               <td><strong>Soak Off + New Dip</strong></td>
-              <td class="price">$50</td>
+              <td class="price">$50 · 1 h</td>
               <td>Removal of existing dip powder followed by a new dip set.</td>
             </tr>
             <tr>
@@ -133,12 +136,12 @@
             </tr>
             <tr>
               <td>Gel/Dip Removal with New Service</td>
-              <td class="price">+$5</td>
+              <td class="price">+$5 · 5 min</td>
               <td>Removal paired with another nail service.</td>
             </tr>
             <tr>
               <td>Gel/Dip Removal Only</td>
-              <td class="price">$15</td>
+              <td class="price">$15 · 15 min</td>
               <td>Standalone removal service.</td>
             </tr>
           </tbody>

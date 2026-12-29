@@ -64,7 +64,10 @@
     body{overflow-wrap:anywhere}
     th{overflow-wrap:normal}
     @media(max-width:480px){th,td{padding:10px 7px}
-    .price{white-space:normal;overflow-wrap:normal}
+    table{table-layout:fixed;}
+    th,td,.price{overflow-wrap:anywhere;}
+    th:nth-child(2){width:32%;}
+    .price{white-space:normal;}
     .header-cta,.btn{max-width:100%;white-space:normal}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
@@ -107,59 +110,59 @@
           <tbody>
             <tr>
               <td>Eyebrows</td>
-              <td class="price">$12</td>
+              <td class="price">$12 · 10 min</td>
             </tr>
             <tr>
               <td>Lip</td>
-              <td class="price">$10</td>
+              <td class="price">$10 · 5 min</td>
             </tr>
             <tr>
               <td>Chin</td>
-              <td class="price">$12+</td>
+              <td class="price">$12+ · 5 min</td>
             </tr>
             <tr>
               <td>Side Burn</td>
-              <td class="price">$15</td>
+              <td class="price">$15 · 10 min</td>
             </tr>
             <tr>
               <td>Full Face</td>
-              <td class="price">$35+</td>
+              <td class="price">$35+ · 20 min</td>
             </tr>
             <tr>
               <td>Under Arm</td>
-              <td class="price">$20+</td>
+              <td class="price">$20+ · 15 min</td>
             </tr>
             <tr>
               <td>Half Arm</td>
-              <td class="price">$25+</td>
+              <td class="price">$25+ · 20 min</td>
             </tr>
             <tr>
               <td>Full Arm</td>
-              <td class="price">$35+</td>
+              <td class="price">$35+ · 30 min</td>
             </tr>
             <tr>
               <td>Half Leg</td>
-              <td class="price">$40+</td>
+              <td class="price">$40+ · 25 min</td>
             </tr>
             <tr>
               <td>Full Leg</td>
-              <td class="price">$55+</td>
+              <td class="price">$55+ · 40 min</td>
             </tr>
             <tr>
               <td>Chest</td>
-              <td class="price">$45+</td>
+              <td class="price">$45+ · 30 min</td>
             </tr>
             <tr>
               <td>Back</td>
-              <td class="price">$45+</td>
+              <td class="price">$45+ · 30 min</td>
             </tr>
             <tr>
               <td>Bikini</td>
-              <td class="price">$45+</td>
+              <td class="price">$45+ · 20 min</td>
             </tr>
             <tr>
               <td>Brazilian</td>
-              <td class="price">$60+</td>
+              <td class="price">$60+ · 30 min</td>
             </tr>
           </tbody>
         </table>

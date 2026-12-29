@@ -64,7 +64,10 @@
     body{overflow-wrap:anywhere}
     th{overflow-wrap:normal}
     @media(max-width:480px){th,td{padding:10px 7px}
-    .price{white-space:normal;overflow-wrap:normal}
+    table{table-layout:fixed;}
+    th,td,.price{overflow-wrap:anywhere;}
+    th:nth-child(2){width:32%;}
+    .price{white-space:normal;}
     .header-cta,.btn{max-width:100%;white-space:normal}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
@@ -115,27 +118,27 @@
             </tr>
             <tr>
               <td><strong>Builder Gel Refill</strong></td>
-              <td class="price">$55+</td>
+              <td class="price">$55+ · 1 h</td>
               <td>Maintenance fill for existing builder gel; includes gel polish.</td>
             </tr>
             <tr>
               <td>Hard Gel Manicure</td>
-              <td class="price">$45</td>
+              <td class="price">$45 · 50 min</td>
               <td>Extra hard gel layer to reinforce a gel manicure.</td>
             </tr>
             <tr>
               <td>Gel-X Full Set</td>
-              <td class="price">$60+</td>
+              <td class="price">$60+ · 1 h</td>
               <td>Full-coverage soft gel extensions.</td>
             </tr>
             <tr>
               <td>Acrylic Full Set</td>
-              <td class="price">$55+</td>
+              <td class="price">$55+ · 1 h</td>
               <td>Traditional acrylic set; includes gel polish.</td>
             </tr>
             <tr>
               <td>Dip on Natural Nails</td>
-              <td class="price">$45</td>
+              <td class="price">$45 · 50 min</td>
               <td>Dip powder overlay on natural nails.</td>
             </tr>
           </tbody>

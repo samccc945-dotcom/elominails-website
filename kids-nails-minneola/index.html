@@ -64,7 +64,10 @@
     body{overflow-wrap:anywhere}
     th{overflow-wrap:normal}
     @media(max-width:480px){th,td{padding:10px 7px}
-    .price{white-space:normal;overflow-wrap:normal}
+    table{table-layout:fixed;}
+    th,td,.price{overflow-wrap:anywhere;}
+    th:nth-child(2){width:32%;}
+    .price{white-space:normal;}
     .header-cta,.btn{max-width:100%;white-space:normal}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
@@ -104,31 +107,31 @@
           <tbody>
             <tr>
               <td><strong>Manicure</strong></td>
-              <td class="price">$15</td>
+              <td class="price">$15 · 20 min</td>
             </tr>
             <tr>
               <td><strong>Gel Manicure</strong></td>
-              <td class="price">$25</td>
+              <td class="price">$25 · 25 min</td>
             </tr>
             <tr>
               <td><strong>Pedicure</strong></td>
-              <td class="price">$25</td>
+              <td class="price">$25 · 25 min</td>
             </tr>
             <tr>
               <td><strong>Gel Pedicure</strong></td>
-              <td class="price">$35</td>
+              <td class="price">$35 · 30 min</td>
             </tr>
             <tr>
               <td>Polish Change (Hands)</td>
-              <td class="price">$10</td>
+              <td class="price">$10 · 10 min</td>
             </tr>
             <tr>
               <td>Polish Change (Feet)</td>
-              <td class="price">$10</td>
+              <td class="price">$10 · 10 min</td>
             </tr>
             <tr>
               <td><strong>Mani + Pedi</strong></td>
-              <td class="price">$35</td>
+              <td class="price">$35 · 50 min</td>
             </tr>
           </tbody>
         </table>
